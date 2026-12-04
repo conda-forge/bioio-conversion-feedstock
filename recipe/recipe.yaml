@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: bioio-conversion
-  version: "4.1.0"
+  version: "4.1.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/bioio_conversion-${{ version }}.tar.gz
-  sha256: 17050ed4b83889f4f2ead388be2323ac49d41b78e91c48207c6809fe665b633f
+  sha256: 5558191d3eb95de233e3060a6dbda9c878e28bb8ba95b34a8d37bfe0f29d71f3
 
 build:
   number: 0
