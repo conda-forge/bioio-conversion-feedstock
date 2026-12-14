@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: bioio-conversion
-  version: "4.2.1"
+  version: "4.3.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/bioio_conversion-${{ version }}.tar.gz
-  sha256: b1325e6f2617074a63de3524a37d914ba52da4e08a1582f552f92ec32d1ffae2
+  sha256: c713b03dc7391b499583e056e85baaa5977f507e1be69805b102269db06eb527
 
 build:
   number: 0
@@ -32,7 +32,7 @@ requirements:
     - python >=${{ python_min }}
     - bioio >=3.0.0
     - bioio-base >=3.4.0
-    - bioio-ome-zarr >=3.6.0
+    - bioio-ome-zarr >=4.1.0
     - numpy >=1.24.0
     - dask-core >=2021.10.0
     - numcodecs >=0.10.0
